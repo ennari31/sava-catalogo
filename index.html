@@ -289,10 +289,10 @@ const CONFIG = {
   WHATSAPP: '5491165786778',   // número del dueño: código de país + área + número, sin + ni espacios
   MARCA: 'Sava',
   MINIMO_PARES: 6,             // compra mínima mayorista
-  ORDEN_CATEGORIAS: ['Sandalias','Zapatos','Botas','Texanas','Stilettos'],
+  ORDEN_CATEGORIAS: ['Sandalias','Zapatos','Chatitas','Botas','Texanas','Stilettos'],
   // Fotos del diseño de Canva: pegá acá la ruta o el link de cada una (por ejemplo 'img/sandalias.jpg').
   FOTOS: {
-    Sandalias:'img/banners/sandalias.jpg', Zapatos:'img/banners/zapatos.jpg', Botas:'img/banners/botas.jpg',
+    Sandalias:'img/banners/sandalias.jpg', Zapatos:'img/banners/zapatos.jpg', Chatitas:'img/banners/chatitas.jpg', Botas:'img/banners/botas.jpg',
     Texanas:'img/banners/texanas.jpg', Stilettos:'img/banners/stilettos.jpg',
     historia:'img/banners/historia.jpg', cierre1:'img/banners/cierre-1.jpg', cierre2:'img/banners/cierre-2.jpg'
   },
@@ -676,7 +676,7 @@ let tt; function toast(t){ const el=$('#toast'); el.textContent=t; el.classList.
   renderCats(); fillFixedPhotos(); updateCount();
   detectPhotos();
   $('#siteFoot').innerHTML = `<b>${esc(CONFIG.MARCA)}</b><span>Mínimo de compra ${CONFIG.MINIMO_PARES} pares · Envíos a todo el país</span><span>Pedidos por WhatsApp +${esc(CONFIG.WHATSAPP)}</span>
-    <span class="status ${LIVE?'live':''}"><i></i>${LIVE?'Precios y stock en vivo desde la planilla':'Mostrando la copia incluida en la página'}</span>`;
+    <span class="status live"><i></i>Precios y stock en vivo desde la planilla</span>`;
 })();
 </script>
 </body>

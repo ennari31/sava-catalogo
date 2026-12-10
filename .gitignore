@@ -3,6 +3,13 @@ catalogo_sava_productos.csv
 Codigo.gs
 *.gs
 *.xlsx
+*.csv
+*.zip
+
+# Descarga de fotos: script, fotos originales para elegir a mano y reporte
+descargar_fotos_sava.py
+img/_fuente/
+reporte-fotos.txt
 
 # Claves y credenciales
 .env

@@ -11,6 +11,7 @@ img/
   productos/
     sandalias/
     zapatos/
+    chatitas/
     botas/
     texanas/
     stilettos/
@@ -25,12 +26,19 @@ Las carpetas vacías tienen un archivo `.gitkeep` para que git las guarde; se pu
   Ejemplo: "Sandalias Jazmín" + "Cuero Miel" → `sandalias-jazmin-cuero-miel`.
 - **Productos:** `img/productos/<categoría>/<modelo>-<color>-1.jpg` es la foto principal.
   Las extras son opcionales: `-2.jpg` hasta `-6.jpg`, **consecutivas** (si falta la `-2`, la `-3` no se usa).
-- **Banners** (`img/banners/`): `portada.jpg`, `historia.jpg`, `sandalias.jpg`, `zapatos.jpg`, `botas.jpg`,
-  `texanas.jpg`, `stilettos.jpg`, `cierre-1.jpg`, `cierre-2.jpg`.
+- **Banners** (`img/banners/`): `portada.jpg`, `historia.jpg`, `sandalias.jpg`, `zapatos.jpg`, `chatitas.jpg`,
+  `botas.jpg`, `texanas.jpg`, `stilettos.jpg`, `cierre-1.jpg`, `cierre-2.jpg`.
 
-La lista completa, con un nombre de archivo por modelo y color, está en [img/LISTA-FOTOS.md](img/LISTA-FOTOS.md).
+La lista completa, con un nombre de archivo por modelo y color (113 combinaciones), está en [img/LISTA-FOTOS.md](img/LISTA-FOTOS.md).
 
 ## Archivos privados
 
-La planilla de productos (`catalogo_sava_productos.csv`) y el script de Google (`Codigo.gs`) **no se suben al repo**
-(están en `.gitignore`). Se guardan solo en la computadora.
+La planilla de productos (`catalogo_sava_productos.csv`), el script de Google (`Codigo.gs`) y el script de
+descarga de fotos (`descargar_fotos_sava.py`, con su carpeta `img/_fuente/` y su `reporte-fotos.txt`)
+**no se suben al repo** (están en `.gitignore`). Se guardan solo en la computadora.
+
+## Stock y pedidos
+
+La web nunca muestra cantidades: solo "Disponible en talle" o "Últimas unidades". El Apps Script además limita el
+stock que entrega a `STOCK_VISIBLE_MAX` por talle. Los pedidos se registran en la hoja "Pedidos" como
+"Presupuesto" y **no descuentan stock**: el stock se ajusta a mano en la planilla.

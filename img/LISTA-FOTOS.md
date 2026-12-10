@@ -13,13 +13,14 @@ Nombres exactos que tiene que tener cada foto. Generada a partir de la planilla 
 - [ ] `historia.jpg`
 - [ ] `sandalias.jpg`
 - [ ] `zapatos.jpg`
+- [ ] `chatitas.jpg`
 - [ ] `botas.jpg`
 - [ ] `texanas.jpg`
 - [ ] `stilettos.jpg`
 - [ ] `cierre-1.jpg`
 - [ ] `cierre-2.jpg`
 
-## Productos — 92 combinaciones de modelo y color
+## Productos — 113 combinaciones de modelo y color
 
 ### `img/productos/sandalias/` — 12
 
@@ -38,10 +39,14 @@ Nombres exactos que tiene que tener cada foto. Generada a partir de la planilla 
 | Sandalias Jazmín    | Cuero Chocolate | `sandalias-jazmin-cuero-chocolate-1.jpg`    | `sandalias-jazmin-cuero-chocolate-2.jpg` … `sandalias-jazmin-cuero-chocolate-6.jpg`       |
 | Sandalias Jazmín    | Cuero Manteca   | `sandalias-jazmin-cuero-manteca-1.jpg`      | `sandalias-jazmin-cuero-manteca-2.jpg` … `sandalias-jazmin-cuero-manteca-6.jpg`           |
 
-### `img/productos/zapatos/` — 51
+### `img/productos/zapatos/` — 55
 
 | Modelo                | Color             | Foto principal                                 | Extras opcionales                                                                               |
 | --------------------- | ----------------- | ---------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Guillermina Francis   | Charol            | `guillermina-francis-charol-1.jpg`             | `guillermina-francis-charol-2.jpg` … `guillermina-francis-charol-6.jpg`                         |
+| Guillermina Francis   | Cuero             | `guillermina-francis-cuero-1.jpg`              | `guillermina-francis-cuero-2.jpg` … `guillermina-francis-cuero-6.jpg`                           |
+| Guillerminas Murcia   | Cuero             | `guillerminas-murcia-cuero-1.jpg`              | `guillerminas-murcia-cuero-2.jpg` … `guillerminas-murcia-cuero-6.jpg`                           |
+| Guillerminas Murcia   | Charol            | `guillerminas-murcia-charol-1.jpg`             | `guillerminas-murcia-charol-2.jpg` … `guillerminas-murcia-charol-6.jpg`                         |
 | Guillermina Supernova | Chocolate         | `guillermina-supernova-chocolate-1.jpg`        | `guillermina-supernova-chocolate-2.jpg` … `guillermina-supernova-chocolate-6.jpg`               |
 | Guillermina Supernova | Maiz              | `guillermina-supernova-maiz-1.jpg`             | `guillermina-supernova-maiz-2.jpg` … `guillermina-supernova-maiz-6.jpg`                         |
 | Guillermina Supernova | Bordo             | `guillermina-supernova-bordo-1.jpg`            | `guillermina-supernova-bordo-2.jpg` … `guillermina-supernova-bordo-6.jpg`                       |
@@ -72,8 +77,8 @@ Nombres exactos que tiene que tener cada foto. Generada a partir de la planilla 
 | Guillermina Napoles   | Negro Charol      | `guillermina-napoles-negro-charol-1.jpg`       | `guillermina-napoles-negro-charol-2.jpg` … `guillermina-napoles-negro-charol-6.jpg`             |
 | Guillermina Napoles   | Manteca           | `guillermina-napoles-manteca-1.jpg`            | `guillermina-napoles-manteca-2.jpg` … `guillermina-napoles-manteca-6.jpg`                       |
 | Guillermina Napoles   | Chocolate         | `guillermina-napoles-chocolate-1.jpg`          | `guillermina-napoles-chocolate-2.jpg` … `guillermina-napoles-chocolate-6.jpg`                   |
-| Guilermina Parma      | Negro             | `guilermina-parma-negro-1.jpg`                 | `guilermina-parma-negro-2.jpg` … `guilermina-parma-negro-6.jpg`                                 |
-| Guilermina Parma      | Negro charol      | `guilermina-parma-negro-charol-1.jpg`          | `guilermina-parma-negro-charol-2.jpg` … `guilermina-parma-negro-charol-6.jpg`                   |
+| Guillermina Parma     | Negro             | `guillermina-parma-negro-1.jpg`                | `guillermina-parma-negro-2.jpg` … `guillermina-parma-negro-6.jpg`                               |
+| Guillermina Parma     | Negro charol      | `guillermina-parma-negro-charol-1.jpg`         | `guillermina-parma-negro-charol-2.jpg` … `guillermina-parma-negro-charol-6.jpg`                 |
 | Guillermina Turin     | Bordó charol      | `guillermina-turin-bordo-charol-1.jpg`         | `guillermina-turin-bordo-charol-2.jpg` … `guillermina-turin-bordo-charol-6.jpg`                 |
 | Guillermina Turin     | Negro cuero       | `guillermina-turin-negro-cuero-1.jpg`          | `guillermina-turin-negro-cuero-2.jpg` … `guillermina-turin-negro-cuero-6.jpg`                   |
 | Guillermina Turin     | Chocolate cuero   | `guillermina-turin-chocolate-cuero-1.jpg`      | `guillermina-turin-chocolate-cuero-2.jpg` … `guillermina-turin-chocolate-cuero-6.jpg`           |
@@ -94,29 +99,51 @@ Nombres exactos que tiene que tener cada foto. Generada a partir de la planilla 
 | Guillermina Roma      | Animal Print      | `guillermina-roma-animal-print-1.jpg`          | `guillermina-roma-animal-print-2.jpg` … `guillermina-roma-animal-print-6.jpg`                   |
 | Guillermina Roma      | Nude              | `guillermina-roma-nude-1.jpg`                  | `guillermina-roma-nude-2.jpg` … `guillermina-roma-nude-6.jpg`                                   |
 
-### `img/productos/botas/` — 8
+### `img/productos/chatitas/` — 10
 
-| Modelo             | Color        | Foto principal                       | Extras opcionales                                                           |
-| ------------------ | ------------ | ------------------------------------ | --------------------------------------------------------------------------- |
-| Bota Malaga        | Gamuza Negro | `bota-malaga-gamuza-negro-1.jpg`     | `bota-malaga-gamuza-negro-2.jpg` … `bota-malaga-gamuza-negro-6.jpg`         |
-| Bota Malaga        | Cuero Negro  | `bota-malaga-cuero-negro-1.jpg`      | `bota-malaga-cuero-negro-2.jpg` … `bota-malaga-cuero-negro-6.jpg`           |
-| Borcego Manchester | Negro        | `borcego-manchester-negro-1.jpg`     | `borcego-manchester-negro-2.jpg` … `borcego-manchester-negro-6.jpg`         |
-| Botineta Florencia | Negro        | `botineta-florencia-negro-1.jpg`     | `botineta-florencia-negro-2.jpg` … `botineta-florencia-negro-6.jpg`         |
-| Botineta Florencia | Chocolate    | `botineta-florencia-chocolate-1.jpg` | `botineta-florencia-chocolate-2.jpg` … `botineta-florencia-chocolate-6.jpg` |
-| Botineta Berlin    | Negro        | `botineta-berlin-negro-1.jpg`        | `botineta-berlin-negro-2.jpg` … `botineta-berlin-negro-6.jpg`               |
-| Botineta Berlin    | Chocolate    | `botineta-berlin-chocolate-1.jpg`    | `botineta-berlin-chocolate-2.jpg` … `botineta-berlin-chocolate-6.jpg`       |
-| Botineta Berlin    | Charol negro | `botineta-berlin-charol-negro-1.jpg` | `botineta-berlin-charol-negro-2.jpg` … `botineta-berlin-charol-negro-6.jpg` |
+| Modelo          | Color     | Foto principal                    | Extras opcionales                                                     |
+| --------------- | --------- | --------------------------------- | --------------------------------------------------------------------- |
+| Chatitas Lamai  | Negro     | `chatitas-lamai-negro-1.jpg`      | `chatitas-lamai-negro-2.jpg` … `chatitas-lamai-negro-6.jpg`           |
+| Chatitas Lamai  | Chocolate | `chatitas-lamai-chocolate-1.jpg`  | `chatitas-lamai-chocolate-2.jpg` … `chatitas-lamai-chocolate-6.jpg`   |
+| Chatitas Niza   | Negro     | `chatitas-niza-negro-1.jpg`       | `chatitas-niza-negro-2.jpg` … `chatitas-niza-negro-6.jpg`             |
+| Chatitas Niza   | Chocolate | `chatitas-niza-chocolate-1.jpg`   | `chatitas-niza-chocolate-2.jpg` … `chatitas-niza-chocolate-6.jpg`     |
+| Chatitas Kravit | Negro     | `chatitas-kravit-negro-1.jpg`     | `chatitas-kravit-negro-2.jpg` … `chatitas-kravit-negro-6.jpg`         |
+| Chatitas Kravit | Chocolate | `chatitas-kravit-chocolate-1.jpg` | `chatitas-kravit-chocolate-2.jpg` … `chatitas-kravit-chocolate-6.jpg` |
+| Chatitas Altea  | Negro     | `chatitas-altea-negro-1.jpg`      | `chatitas-altea-negro-2.jpg` … `chatitas-altea-negro-6.jpg`           |
+| Chatitas Altea  | Chocolate | `chatitas-altea-chocolate-1.jpg`  | `chatitas-altea-chocolate-2.jpg` … `chatitas-altea-chocolate-6.jpg`   |
+| Chatitas Sawi   | Negro     | `chatitas-sawi-negro-1.jpg`       | `chatitas-sawi-negro-2.jpg` … `chatitas-sawi-negro-6.jpg`             |
+| Chatitas Sawi   | Chocolate | `chatitas-sawi-chocolate-1.jpg`   | `chatitas-sawi-chocolate-2.jpg` … `chatitas-sawi-chocolate-6.jpg`     |
 
-### `img/productos/texanas/` — 6
+### `img/productos/botas/` — 14
 
-| Modelo           | Color     | Foto principal                     | Extras opcionales                                                       |
-| ---------------- | --------- | ---------------------------------- | ----------------------------------------------------------------------- |
-| Texana Dallas    | Jeans     | `texana-dallas-jeans-1.jpg`        | `texana-dallas-jeans-2.jpg` … `texana-dallas-jeans-6.jpg`               |
-| Texana Dallas    | Chocolate | `texana-dallas-chocolate-1.jpg`    | `texana-dallas-chocolate-2.jpg` … `texana-dallas-chocolate-6.jpg`       |
-| Texana Dallas    | Negro     | `texana-dallas-negro-1.jpg`        | `texana-dallas-negro-2.jpg` … `texana-dallas-negro-6.jpg`               |
-| Texana Dallas    | Suela     | `texana-dallas-suela-1.jpg`        | `texana-dallas-suela-2.jpg` … `texana-dallas-suela-6.jpg`               |
-| Texana Nashville | Suela     | `texana-nashville-suela-1.jpg`     | `texana-nashville-suela-2.jpg` … `texana-nashville-suela-6.jpg`         |
-| Texana Nashville | Chocolate | `texana-nashville-chocolate-1.jpg` | `texana-nashville-chocolate-2.jpg` … `texana-nashville-chocolate-6.jpg` |
+| Modelo                     | Color           | Foto principal                            | Extras opcionales                                                                     |
+| -------------------------- | --------------- | ----------------------------------------- | ------------------------------------------------------------------------------------- |
+| Bota Londres Sava          | Cuero Negro     | `bota-londres-sava-cuero-negro-1.jpg`     | `bota-londres-sava-cuero-negro-2.jpg` … `bota-londres-sava-cuero-negro-6.jpg`         |
+| Bota Londres Sava          | Animal Print    | `bota-londres-sava-animal-print-1.jpg`    | `bota-londres-sava-animal-print-2.jpg` … `bota-londres-sava-animal-print-6.jpg`       |
+| Bota Londres Sava          | Cuero Chocolate | `bota-londres-sava-cuero-chocolate-1.jpg` | `bota-londres-sava-cuero-chocolate-2.jpg` … `bota-londres-sava-cuero-chocolate-6.jpg` |
+| Bota Londres Sava          | Cuero Manteca   | `bota-londres-sava-cuero-manteca-1.jpg`   | `bota-londres-sava-cuero-manteca-2.jpg` … `bota-londres-sava-cuero-manteca-6.jpg`     |
+| Bota Barcelona Rocker Sava | Negro           | `bota-barcelona-rocker-sava-negro-1.jpg`  | `bota-barcelona-rocker-sava-negro-2.jpg` … `bota-barcelona-rocker-sava-negro-6.jpg`   |
+| Bota Madrid Punta Fina     | Negro           | `bota-madrid-punta-fina-negro-1.jpg`      | `bota-madrid-punta-fina-negro-2.jpg` … `bota-madrid-punta-fina-negro-6.jpg`           |
+| Bota Malaga                | Gamuza Negro    | `bota-malaga-gamuza-negro-1.jpg`          | `bota-malaga-gamuza-negro-2.jpg` … `bota-malaga-gamuza-negro-6.jpg`                   |
+| Bota Malaga                | Cuero Negro     | `bota-malaga-cuero-negro-1.jpg`           | `bota-malaga-cuero-negro-2.jpg` … `bota-malaga-cuero-negro-6.jpg`                     |
+| Borcego Manchester         | Negro           | `borcego-manchester-negro-1.jpg`          | `borcego-manchester-negro-2.jpg` … `borcego-manchester-negro-6.jpg`                   |
+| Botineta Florencia         | Negro           | `botineta-florencia-negro-1.jpg`          | `botineta-florencia-negro-2.jpg` … `botineta-florencia-negro-6.jpg`                   |
+| Botineta Florencia         | Chocolate       | `botineta-florencia-chocolate-1.jpg`      | `botineta-florencia-chocolate-2.jpg` … `botineta-florencia-chocolate-6.jpg`           |
+| Botineta Berlin            | Negro           | `botineta-berlin-negro-1.jpg`             | `botineta-berlin-negro-2.jpg` … `botineta-berlin-negro-6.jpg`                         |
+| Botineta Berlin            | Chocolate       | `botineta-berlin-chocolate-1.jpg`         | `botineta-berlin-chocolate-2.jpg` … `botineta-berlin-chocolate-6.jpg`                 |
+| Botineta Berlin            | Charol negro    | `botineta-berlin-charol-negro-1.jpg`      | `botineta-berlin-charol-negro-2.jpg` … `botineta-berlin-charol-negro-6.jpg`           |
+
+### `img/productos/texanas/` — 7
+
+| Modelo                  | Color     | Foto principal                        | Extras opcionales                                                             |
+| ----------------------- | --------- | ------------------------------------- | ----------------------------------------------------------------------------- |
+| Bota Texana Boston Sava | Suela     | `bota-texana-boston-sava-suela-1.jpg` | `bota-texana-boston-sava-suela-2.jpg` … `bota-texana-boston-sava-suela-6.jpg` |
+| Texana Dallas           | Jeans     | `texana-dallas-jeans-1.jpg`           | `texana-dallas-jeans-2.jpg` … `texana-dallas-jeans-6.jpg`                     |
+| Texana Dallas           | Chocolate | `texana-dallas-chocolate-1.jpg`       | `texana-dallas-chocolate-2.jpg` … `texana-dallas-chocolate-6.jpg`             |
+| Texana Dallas           | Negro     | `texana-dallas-negro-1.jpg`           | `texana-dallas-negro-2.jpg` … `texana-dallas-negro-6.jpg`                     |
+| Texana Dallas           | Suela     | `texana-dallas-suela-1.jpg`           | `texana-dallas-suela-2.jpg` … `texana-dallas-suela-6.jpg`                     |
+| Texana Nashville        | Suela     | `texana-nashville-suela-1.jpg`        | `texana-nashville-suela-2.jpg` … `texana-nashville-suela-6.jpg`               |
+| Texana Nashville        | Chocolate | `texana-nashville-chocolate-1.jpg`    | `texana-nashville-chocolate-2.jpg` … `texana-nashville-chocolate-6.jpg`       |
 
 ### `img/productos/stilettos/` — 15
 
